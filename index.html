@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOMBSKUY</title>
+
+    <link rel="stylesheet" href="src/css/style.css"></canvas>
+</head>
+
+<body>
+
+    <div id="gameContainer" style="display: none;">
+        <div id="gameBoard">
+        </div>
+        <div id="gameInfo">
+            <h2>BOMBSKUY</h2>
+            <div id="userInfo">
+                <span>Player: <span id="playerDisplay"></span></span>
+                <span>Time: <span id="timerDisplay"></span></span>
+            </div>
+            <img src="assets/images/heart_indicator.png" alt="">
+            <div class="imageInfo">
+                <div class="items-info">
+                    <img src="assets/images/tnt.png" width="54px" alt="">
+                    <p>=</p>
+                    <p id="tntDisplay">5</p>
+                </div>
+                <div class="items-info">
+                    <img src="assets/images/wall_crack.png" width="54px" alt="">
+                    <p>=</p>
+                    <p id="wallCrackDisplay">0</p>
+                </div>
+                <div class="items-info">
+                    <img src="assets/images/ice.png" width="54px" alt="">
+                    <p>=</p>
+                    <p id="iceDisplay">1</p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div id="welcomeContainer">
+        <img src="assets/images/logo.png" alt="">
+        <input type="text" name="username" id="usernameInput" placeholder="Input Username" value="">
+        <select value='Select'>
+            <option value="select">select level</option>
+
+            <option value="level1">Level 1</option>
+            <option value="level2">Level 2</option>
+            <option value="level3">Level 3</option>
+        </select>
+        <div class="btn-group">
+            <button id="playGameBtn" disabled>Play Game</button>
+            <button id="InstructionBtn">Instruction</button>
+        </div>
+        </input>
+        <button type="play"></button>
+    </div>
+
+    <div id="instructionModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span id="closeInstructionModal">&times;</span>
+            <h3>How To Play Game</h3>
+            <ol>
+                <li>Input username</li>
+                <li>Put the bomb</li>
+                <li>Blow up as many walls as possible</li>
+                <li>blow up enemies</li>
+                enjoy
+            </ol>
+        </div>
+    </div>
+    <!-- <img src="assets/images/stone.jpg" alt=""> -->
+
+    <script src="src/js/fun.js"></script>
+    <script src="src/js/script.js"></script>
+</body>
+
+</html>

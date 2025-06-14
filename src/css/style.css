@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --color-bg : #ffffff;
+}
+
+
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle to center, #fff #eeeeee);
+    min-width: 100vw;
+    min-height: 100vh;
+    width: 100%;
+    height: 100%;
+}
+
+#gameContainer{
+    display: flex;
+    flex-direction: row;
+    height: 600px;
+    width: 1000px;
+    background-color: rgb(58, 58, 58);
+}
+#gameBoard{
+    margin: auto;
+    width: fit-content;
+    height: fit-content;
+    display: grid;
+    grid-template-columns: repeat(9,1fr);
+    grid-template-columns: repeat(11,1fr);
+}
+#gameInfo{
+    flex-grow: 1;
+    color: white;
+    padding: 20px 30px;
+    & h2 {
+        font-size: 2rem;
+        text-align: center;
+    }
+}
+#userInfo{
+    margin: 10px 0px ;
+    display: flex;
+    flex-direction: column;
+}
+.imageInfo{
+    margin: 10px 0;
+    display: flex;
+    gap: 12px;
+    flex-direction: column;
+    width: 100%;
+}
+.items-info{
+    display: flex;
+    gap: 3px;
+    flex-direction: row;
+    align-items: center;
+    font-weight: bold;
+    & p {
+        font-size: 1.4em;
+    }
+}
+.cell{
+    width: 66px;
+    height: 66px;
+    border: 1px white solid;
+    background-color: blue;
+    background-image: url("/assets/images/grass.png");
+}
+
+.stone{
+    width: 66px;
+    height: 66px;
+    border: 1px white solid;
+    /* background-color: rgb(26, 26, 66); */
+    background-image: url("/assets/images/stone.jpg");
+}
+
+.test{
+    background-image: url("/assets/images/wall.png");
+}
+
+#welcomeContainer{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+#usernameInput{
+    padding: 10px;
+    border: 2px solid;
+    background-color: orangered;
+    color: white;
+    border-radius: 5px;
+}
+
+#usernameInput::placeholder{
+    color: white;
+}
+
+.btn-group{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    & button{
+        background-color: black;
+        width: 40%;
+        padding: 10px;
+        color:#eeeeee;
+        border-radius: 6px;
+        transition: backgroundColor 1s ease-in-out;
+    }
+}
+
+button:disabled{
+    color:#eeeeee;
+    background-color: gray;
+}
+button:hover{
+    background-color: rgb(66, 61, 61);
+}
+button:disabled:hover{
+    background-color: rgb(186, 185, 185);
+}
+
+.modal{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(10, 10, 10, 0.5);
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content{
+background-color: whitesmoke;
+padding: 50px 50px;
+position: relative;
+border-radius: 5px;
+& h3{
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+}
+
+#closeInstructionModal{
+    position: absolute;
+    background-color: red;
+    color: black;
+    top:  15px;
+    right: 20px;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
